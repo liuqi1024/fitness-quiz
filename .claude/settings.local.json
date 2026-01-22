@@ -6,7 +6,42 @@
       "Bash(git init:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
-      "Bash(npm run dev)"
+      "Bash(npm run dev)",
+      "mcp__zai-mcp-server__extract_text_from_screenshot",
+      "Bash(setx:*)",
+      "Bash(ssh-keygen:*)",
+      "Bash(ssh:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)",
+      "Bash(claude mcp add:*)",
+      "Bash(claude mcp list:*)",
+      "Bash(dir:*)",
+      "Bash(claude skill list:*)",
+      "Bash(ren:*)",
+      "Bash(file:*)",
+      "WebSearch",
+      "Skill(addq)",
+      "Bash(ls:*)",
+      "Bash(python:*)",
+      "Bash(node:*)",
+      "Skill(document-skills:frontend-design)",
+      "Skill(pdf)",
+      "Bash(pip install:*)",
+      "Skill(xlsx)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python .claude/hooks/auto_qa_check.py"
+          }
+        ]
+      }
     ]
   }
 }
